@@ -34,7 +34,7 @@ Built as part of the Python Development Internship at Aptura Tech Solutions (Bat
 
 ```
 student-record-system/
-├── main.py            # Menu loop and all feature functions
+├── student_management.py            # Menu loop and all feature functions
 ├── students.txt         # Generated automatically — stores student records
 └── README.md
 ```
@@ -42,7 +42,7 @@ student-record-system/
 ## Getting Started
 
 ```bash
-python main.py
+python student_management.py
 ```
 
 No installation is required beyond Python 3 itself — there are no external
